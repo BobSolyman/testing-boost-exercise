@@ -1,5 +1,7 @@
 # SIDEMADE - Simple Dense Matrix Decomposition
 
+[![CI](https://github.com/BobSolyman/testing-boost-exercise/actions/workflows/ci.yml/badge.svg)](https://github.com/BobSolyman/testing-boost-exercise/actions/workflows/ci.yml)
+
 A simple demo code to read dense matrices from files and solve linear systems with them.
 
 ## Folder Structure
@@ -20,7 +22,7 @@ A simple demo code to read dense matrices from files and solve linear systems wi
   - `matrixIO.hpp/cpp`: IO methods to read Eigen matrices from or write them to csv files
   - `main.cpp`: Main file
 - `tests`: Unit tests
-  
+
 ## Building
 
 You can build the code using CMake:
